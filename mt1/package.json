@@ -1,0 +1,14 @@
+
+{
+  "name": "vehicle-management",
+  "version": "1.0.0",
+  "description": "Vehicle Management Web Application",
+  "main": "httpServer.js",
+  "scripts": {
+    "http": "node httpServer.js",
+    "express": "node expressApp.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
